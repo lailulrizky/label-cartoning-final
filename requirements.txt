@@ -1,3 +1,15 @@
 PySide6>=6.5
 qrcode>=7.4
 openpyxl>=3.1
+
+#butuh innosetup-6.x.x.exe
+
+# python -m venv .venv
+#.venv\Scripts\activate
+#python -m pip install --upgrade pip
+#pip install -r requirements.txt pyinstaller
+
+#setelah masuk .venv
+#pyinstaller --noconfirm --clean --windowed --name LabelCartoning --add-data "assets;assets" main.py
+#setelah file pada dist terbentuk
+#python tools\build.py
